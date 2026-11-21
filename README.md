@@ -1,5 +1,3 @@
-
-
 381 Project Specification
 
 This file will be a rough outline of the specifications
@@ -38,3 +36,6 @@ and NHTSA (..?)
 Resources: recommendation systems (wikipedia), netflix 
 problem.
 
+Build command:
+cmake -B build
+cmake --build build -j

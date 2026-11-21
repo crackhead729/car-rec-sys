@@ -37,21 +37,18 @@ async function scrape() {
         try {
             let response = await fetch(`${baseUrl}?${params.toString()}`);
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            
             let raw = await response.text();
             let data = JSON.parse(raw);
-            
             let items = data.rows || [];
+
             if (items.length === 0) {
                 console.log("empty, aborting...");
                 break;
             }
-            
+
             allRows.push(...items);
             offset += limit;
-            
             await new Promise(r => setTimeout(r, 600));
-            
         } catch (err) {
             console.error(`stopped at offset ${offset}: `, err);
             break;

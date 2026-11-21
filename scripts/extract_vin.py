@@ -1,8 +1,9 @@
 import json
 
-with open("../data/vin.txt", 'w') as out:
-    with open("../data/visorlistings.json", 'r') as vin:
-        data = json.load(vin)
-        for item in data:
-            print(item['vin'], file=out)
+with open("../data/visorlistings.json", 'r') as vin:
+    data = json.load(vin)
 
+fmt = [f"{item['vin']}, {item['year']};\n" for item in data]
+
+with open("../data/vin_year_input.txt", 'w', encoding="utf-8") as out:
+    out.writelines(fmt)
