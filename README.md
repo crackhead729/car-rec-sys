@@ -27,11 +27,12 @@ do the following:
     Make model implementing strategies, and output
     results in a legible format.
 
-Data sourced from visor.vin (make,vin,used/new,price,
-location,miles),
+Data is from visor.vin (make,vin,used/new,price,location,miles),
 https://visor.vin/search/listings?geo_origin_kind=postal_code&geo_origin_country=US&geo_origin_value=%2298028%22&geo_mode=radius&geo_distance_value=200&geo_distance_unit=mi&q=kenmore&q_by=place&price_max=60000&miles_max=75000
 
-and NHTSA (..?)
+NHTSA for technical specs,
+
+fuelefficiency.gov for mpg stats.
 
 Resources: recommendation systems (wikipedia), netflix 
 problem.
@@ -39,3 +40,6 @@ problem.
 Build command:
 cmake -B build
 cmake --build build -j
+
+
+

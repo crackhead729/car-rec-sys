@@ -1,5 +1,5 @@
 data/*
-!./data/data.tar.xz
+!data/data.tar.xz
 
 build/
 out/
