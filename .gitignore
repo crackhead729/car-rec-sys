@@ -1,24 +1,6 @@
 data/*
-!data/data.tar.xz
-
-build/
-out/
-cmake-build-*/
-
-build/
-cmake-build-*/
-CMakeFiles/
-CMakeCache.txt
-*.cmake
-!Find*.cmake
-compile_commands.json
-*.o
-*.obj
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+!data/*.tar.xz
+!.gitignore
 
 __pycache__/
 *.py[cod]
