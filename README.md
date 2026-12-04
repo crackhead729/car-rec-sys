@@ -1,7 +1,7 @@
-381 Project Specification
+Hi! To run project, clone repo, extract data from 
+./data/clean.tar.xz archive, then run rank.py.
 
-This file will be a rough outline of the specifications
-for this project.
+381 Project
 
 We seek to create a car recommendation system that
 receives certain user preferences and outputs a ranking
@@ -36,10 +36,3 @@ fuelefficiency.gov for mpg stats.
 
 Resources: recommendation systems (wikipedia), netflix 
 problem.
-
-Build command:
-cmake -B build
-cmake --build build -j
-
-
-
